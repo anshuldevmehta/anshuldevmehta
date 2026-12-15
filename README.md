@@ -64,7 +64,7 @@ Tools            Git · Linux · IntelliJ IDEA · Postman
 
 ---
 
-### Selected experience
+### Experience Highlights
 
 **Smart Metering & Distributed Re-Architecture**
 
@@ -85,11 +85,9 @@ Worked on an enterprise payment messaging framework designed to normalize messag
 ---
 ### Scope of my current work at Cyanconnode
 
-- Distributed systems and system design
+- Distributed systems design and development using Java/Spring Boot
     
-- Event-driven architecture
-    
-- Kafka and stream processing
+- Event-driven architecture - Kafka and stream processing
     
 - Cloud-native application architecture
     
@@ -106,4 +104,4 @@ Worked on an enterprise payment messaging framework designed to normalize messag
 
 ### Connect
 
-[LinkedIn]([#](https://www.linkedin.com/in/anshuldevmehta/)) · [Email](anshul.dev.mehta@gmail.com)
+[LinkedIn]((https://www.linkedin.com/in/anshuldevmehta/) · [Email](anshul.dev.mehta@gmail.com)
