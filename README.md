@@ -104,4 +104,4 @@ Worked on an enterprise payment messaging framework designed to normalize messag
 
 ### Connect
 
-[LinkedIn]((https://www.linkedin.com/in/anshuldevmehta/) · [Email](anshul.dev.mehta@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/anshuldevmehta/) · [Email](anshul.dev.mehta@gmail.com)
