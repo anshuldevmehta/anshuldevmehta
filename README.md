@@ -8,16 +8,18 @@
 
 ### What I work on
 
-|Area|Expertise|
-|---|---|
-|Distributed Systems|Designing scalable and resilient distributed applications, service-oriented architectures and asynchronous systems|
-|Backend Engineering|Java, Spring Boot, REST APIs, microservices and enterprise application development|
-|Event-Driven Systems|Apache Kafka, Spring Kafka, Kafka Streams, asynchronous processing and event-driven architectures|
-|Architecture & Modernization|Solution design, monolith-to-microservices migration, technology transformation and integration architecture|
-|Cloud & Infrastructure|Docker, Kubernetes, AWS and cloud-compatible application architectures|
-|Integration|Enterprise middleware, REST/SOAP services, third-party integrations and data exchange platforms|
-|Performance & Engineering|Performance improvement, application modernization, testing, POCs and productization|
-|Leadership|Technical mentoring, team building, client collaboration and solution proposals|
+| Area                                                             | Expertise                                                                                                          |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Distributed Systems                                              | Designing scalable and resilient distributed applications, service-oriented architectures and asynchronous systems |
+| Backend Engineering                                              | Java, Spring Boot, REST APIs, microservices and enterprise application development                                 |
+| Event-Driven Systems                                             | Apache Kafka, Spring Kafka, Kafka Streams, asynchronous processing and event-driven architectures                  |
+| Architecture & Modernization                                     | Solution design, monolith-to-microservices migration, technology transformation and integration architecture       |
+| Cloud & Infrastructure                                           | Docker, Kubernetes, AWS and cloud-compatible application architectures                                             |
+| Integration                                                      | Enterprise middleware, REST/SOAP services, third-party integrations and data exchange platforms                    |
+| AI-assisted software development and business process automation | Agentic development using efficient prompting and writing user stories optimized for automated development.        |
+| Performance & Engineering                                        | Performance improvement, application modernization, testing, POCs and productization                               |
+| Leadership                                                       | Technical mentoring, team building, client collaboration and solution proposals                                    |
+| Python                                                           | Automation of repetitive tasks using python scripts to increase productivity                                       |
 
 ---
 
@@ -81,18 +83,7 @@ Worked on risk-management applications and middleware services supporting corpor
 Worked on an enterprise payment messaging framework designed to normalize message formats across payment systems including SWIFT, NEFT, NACHA and RTGS.
 
 ---
-
-### What I'm building on GitHub
-
-I'm using GitHub to document a hands-on journey through modern backend engineering and distributed systems.
-
-**Learning → POCs → Integration Projects → Portfolio System**
-
-The goal is to explore architecture and engineering concepts by building progressively more realistic systems rather than keeping the learning purely theoretical.
-
----
-
-### Currently exploring
+### Scope of my current work at Cyanconnode
 
 - Distributed systems and system design
     
@@ -102,11 +93,7 @@ The goal is to explore architecture and engineering concepts by building progres
     
 - Cloud-native application architecture
     
-- Kubernetes
-    
-- Blockchain & Web3
-    
-- AI-assisted software engineering
+- AI-assisted software development and business process automation
     
 
 ---
